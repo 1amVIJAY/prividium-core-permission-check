@@ -1,0 +1,7 @@
+time: 2026-12-16T03:58:57.431Z
+GET /api/roles status: 200
+{"items":[{"id":"admin","roleName":"admin","systemPermissions":["contract_deployment","full_sequencer_rpc_access","full_read_access","admin_read","admin_write","org_users_manage","org_wallets_manage","org_rpc_access","rpc_read_eth_getBlockByNumber","rpc_read_eth_getLogs","rpc_read_eth_getTransactionByHash","rpc_read_eth_getTransactionReceipt","check_user_read_access","contract_metadata_read"],"isSystemRole":true,"organizationId":null,"createdAt":"2026-12-15T04:48:18.490Z","updatedAt":"2026-12-16T03:58:09.376Z","contractPermissionsCount":0,"usersCount":1},{"id":"role-user","roleName":"user","systemPermissions":[],"isSystemRole":false,"organizationId":null,"createdAt":"2026-12-15T04:48:18.490Z
+user role id: role-user
+POST /api/users body: {"displayName":"Ordinary test user","roles":["role-user"],"wallets":["0x7A39CF207c5079b1a3fd3886102ff9C274a91510"]}
+status: 201
+{"id":"JmouKsyUGqQHwa5Pp3t9L","displayName":"Ordinary test user","source":"adminPanel","suspendedAt":null,"createdAt":"2026-12-16T03:58:57.654Z","updatedAt":"2026-12-16T03:58:57.654Z","organization":null,"roles":[{"id":"role-user","roleName":"user","systemPermissions":[],"isSystemRole":false,"organizationId":null,"createdAt":"2026-12-15T04:48:18.490Z","updatedAt":"2026-12-15T04:48:18.490Z"}],"wallets":[{"id":2,"walletAddress":"0x7A39CF207c5079b1a3fd3886102ff9C274a91510","userId":"JmouKsyUGqQHwa5Pp3t9L","createdAt":"2026-12-16T03:58:57.654Z","updatedAt":"2026-12-16T03:58:57.654Z"}]}

@@ -1,0 +1,58 @@
+Tue Dec 15 04:52:36 UTC 2026
+port 5050 http_code=000
+--- {"jsonrpc":"2.0","id":1,"method":"eth_chainId","params":[]}
+HTTP/1.1 200 OK
+access-control-allow-origin: *
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 999
+x-ratelimit-reset: 60
+content-type: application/json; charset=utf-8
+x-content-type-options: nosniff
+content-length: 75
+Date: Tue, 15 Dec 2026 04:52:36 GMT
+Connection: keep-alive
+Keep-Alive: timeout=620
+
+{"jsonrpc":"2.0","id":1,"error":{"code":-32603,"message":"Internal error"}}
+--- {"jsonrpc":"2.0","id":2,"method":"eth_blockNumber","params":[]}
+HTTP/1.1 200 OK
+access-control-allow-origin: *
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 998
+x-ratelimit-reset: 60
+content-type: application/json; charset=utf-8
+x-content-type-options: nosniff
+content-length: 75
+Date: Tue, 15 Dec 2026 04:52:36 GMT
+Connection: keep-alive
+Keep-Alive: timeout=620
+
+{"jsonrpc":"2.0","id":2,"error":{"code":-32603,"message":"Internal error"}}
+--- {"jsonrpc":"2.0","id":3,"method":"eth_getBalance","params":["0x0000000000000000000000000000000000000001","latest"]}
+HTTP/1.1 200 OK
+access-control-allow-origin: *
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 997
+x-ratelimit-reset: 60
+content-type: application/json; charset=utf-8
+x-content-type-options: nosniff
+content-length: 129
+Date: Tue, 15 Dec 2026 04:52:36 GMT
+Connection: keep-alive
+Keep-Alive: timeout=620
+
+{"jsonrpc":"2.0","id":3,"error":{"message":"Authentication required: send an X-API-Key header or a session token","code":-32090}}
+Tue Dec 15 12:01:58 UTC 2026
+HTTP/1.1 200 OK
+access-control-allow-origin: *
+x-ratelimit-limit: 1000
+x-ratelimit-remaining: 999
+x-ratelimit-reset: 60
+content-type: application/json; charset=utf-8
+x-content-type-options: nosniff
+content-length: 129
+Date: Tue, 15 Dec 2026 12:01:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=620
+
+{"jsonrpc":"2.0","id":4,"error":{"message":"Authentication required: send an X-API-Key header or a session token","code":-32090}}

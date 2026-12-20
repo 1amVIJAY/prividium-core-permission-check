@@ -1,0 +1,4 @@
+SEQUENCER_RPC_URL=http://localhost:8545
+DATABASE_URL=postgres://postgres:postgres@localhost:5432/prividium
+AUTH_METHODS=crypto_native
+CRYPTO_NATIVE_ADMIN_WALLETS=0x5188901216DBAe4f838db75B27c3E82dacD63d1b

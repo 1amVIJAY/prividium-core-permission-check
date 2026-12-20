@@ -1,0 +1,22 @@
+time: 2026-12-16T04:01:18.807Z
+signed in as: 0x7A39CF207c5079b1a3fd3886102ff9C274a91510 roles: user
+--- own address (wallet 2)
+request: {"jsonrpc":"2.0","id":1,"method":"eth_getBalance","params":["0x7A39CF207c5079b1a3fd3886102ff9C274a91510","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":1,"error":{"code":-32603,"message":"Internal error"}}
+--- admin test wallet address
+request: {"jsonrpc":"2.0","id":2,"method":"eth_getBalance","params":["0x5188901216DBAe4f838db75B27c3E82dacD63d1b","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":2,"error":{"code":-32603,"message":"Internal error"}}
+--- other address 0x13a8...3133262
+request: {"jsonrpc":"2.0","id":3,"method":"eth_getBalance","params":["0x13a84AA3a6A6C3ED84D81bA97e657dF2f7133262","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":3,"error":{"code":-32603,"message":"Internal error"}}
+--- other address 0x...0001
+request: {"jsonrpc":"2.0","id":4,"method":"eth_getBalance","params":["0x0000000000000000000000000000000000000001","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":4,"error":{"code":-32603,"message":"Internal error"}}
+--- control: eth_chainId
+request: {"jsonrpc":"2.0","id":5,"method":"eth_chainId","params":[]}
+http status: 200
+response: {"jsonrpc":"2.0","id":5,"error":{"code":-32603,"message":"Internal error"}}

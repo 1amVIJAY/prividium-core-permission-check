@@ -1,0 +1,18 @@
+time: 2026-12-16T04:06:13.083Z
+signed in as: 0x5188901216DBAe4f838db75B27c3E82dacD63d1b (role: admin)
+--- own address
+request: {"jsonrpc":"2.0","id":1,"method":"eth_getBalance","params":["0x5188901216DBAe4f838db75B27c3E82dacD63d1b","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":1,"result":"0x0"}
+--- other address 0x13a8...3133262
+request: {"jsonrpc":"2.0","id":2,"method":"eth_getBalance","params":["0x13a84AA3a6A6C3ED84D81bA97e657dF2f7133262","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":2,"result":"0xad78ebc5ac61cf0c3"}
+--- other address 0x...0001
+request: {"jsonrpc":"2.0","id":3,"method":"eth_getBalance","params":["0x0000000000000000000000000000000000000001","latest"]}
+http status: 200
+response: {"jsonrpc":"2.0","id":3,"result":"0x0"}
+--- control: eth_chainId
+request: {"jsonrpc":"2.0","id":4,"method":"eth_chainId","params":[]}
+http status: 200
+response: {"jsonrpc":"2.0","id":4,"result":"0x539"}

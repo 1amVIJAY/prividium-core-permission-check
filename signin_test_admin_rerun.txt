@@ -1,0 +1,24 @@
+time: 2026-12-16T10:34:39.331Z
+wallet: 0x5188901216DBAe4f838db75B27c3E82dacD63d1b
+authorize: ok
+{
+  "id": "KQA9PH2SsZ81b9zSREv5n",
+  "createdAt": "2026-12-15T12:08:57.804Z",
+  "displayName": "Admin Wallet",
+  "updatedAt": "2026-12-15T12:08:57.804Z",
+  "roles": [
+    {
+      "id": "admin",
+      "roleName": "admin"
+    }
+  ],
+  "wallets": [
+    {
+      "id": 1,
+      "walletAddress": "0x5188901216DBAe4f838db75B27c3E82dacD63d1b",
+      "userId": "KQA9PH2SsZ81b9zSREv5n",
+      "createdAt": "2026-12-15T12:08:57.804Z",
+      "updatedAt": "2026-12-15T12:08:57.804Z"
+    }
+  ]
+}

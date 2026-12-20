@@ -1,0 +1,65 @@
+217-@repo/permissions-api:dev:     rpcReqId: 2
+218-@repo/permissions-api:dev:     method: "eth_getBalance"
+219-@repo/permissions-api:dev: [04:06:10.826] WARN (2504):
+220-@repo/permissions-api:dev:     reqId: "req-6"
+221-@repo/permissions-api:dev:     role: "rpc"
+222-@repo/permissions-api:dev:     actor: {
+223-@repo/permissions-api:dev:       "actorType": "user",
+224-@repo/permissions-api:dev:       "actorId": "JmouKsyUGqQHwa5Pp3t9L",
+225-@repo/permissions-api:dev:       "authSubject": "[shortened]",
+226-@repo/permissions-api:dev:       "traceId": "f6e37c57-4174-42f1-a203-71300659e266",
+227-@repo/permissions-api:dev:       "requestId": "ecc7d137-a57e-4b00-9773-4ea10d1e5c2b"
+228-@repo/permissions-api:dev:     }
+229:@repo/permissions-api:dev:     event: "rpc.permission_denied"
+230-@repo/permissions-api:dev:     method: "eth_getBalance"
+231-@repo/permissions-api:dev:     rpcReqId: 2
+232-@repo/permissions-api:dev:     denialMessage: "Forbidden"
+233-@repo/permissions-api:dev:     reason: "eth_getBalance address check failed. Address 0x5188901216DBAe4f838db75B27c3E82dacD63d1b does not belong to current user/tenant/service"
+234-@repo/permissions-api:dev:     message: "RPC permission denied"
+235-@repo/permissions-api:dev: [04:06:10.826] INFO (2504):
+236-@repo/permissions-api:dev:     reqId: "req-6"
+237-@repo/permissions-api:dev:     role: "rpc"
+--
+276-@repo/permissions-api:dev:     rpcReqId: 3
+277-@repo/permissions-api:dev:     method: "eth_getBalance"
+278-@repo/permissions-api:dev: [04:06:10.850] WARN (2504):
+279-@repo/permissions-api:dev:     reqId: "req-7"
+280-@repo/permissions-api:dev:     role: "rpc"
+281-@repo/permissions-api:dev:     actor: {
+282-@repo/permissions-api:dev:       "actorType": "user",
+283-@repo/permissions-api:dev:       "actorId": "JmouKsyUGqQHwa5Pp3t9L",
+284-@repo/permissions-api:dev:       "authSubject": "[shortened]",
+285-@repo/permissions-api:dev:       "traceId": "2bead67f-83d1-4e1f-a635-36c1be3b7a58",
+286-@repo/permissions-api:dev:       "requestId": "b3bdebc4-3091-4c76-8029-a18f8e80d6a9"
+287-@repo/permissions-api:dev:     }
+288:@repo/permissions-api:dev:     event: "rpc.permission_denied"
+289-@repo/permissions-api:dev:     method: "eth_getBalance"
+290-@repo/permissions-api:dev:     rpcReqId: 3
+291-@repo/permissions-api:dev:     denialMessage: "Forbidden"
+292-@repo/permissions-api:dev:     reason: "eth_getBalance address check failed. Address 0x13a84AA3a6A6C3ED84D81bA97e657dF2f7133262 does not belong to current user/tenant/service"
+293-@repo/permissions-api:dev:     message: "RPC permission denied"
+294-@repo/permissions-api:dev: [04:06:10.850] INFO (2504):
+295-@repo/permissions-api:dev:     reqId: "req-7"
+296-@repo/permissions-api:dev:     role: "rpc"
+--
+335-@repo/permissions-api:dev:     rpcReqId: 4
+336-@repo/permissions-api:dev:     method: "eth_getBalance"
+337-@repo/permissions-api:dev: [04:06:10.871] WARN (2504):
+338-@repo/permissions-api:dev:     reqId: "req-8"
+339-@repo/permissions-api:dev:     role: "rpc"
+340-@repo/permissions-api:dev:     actor: {
+341-@repo/permissions-api:dev:       "actorType": "user",
+342-@repo/permissions-api:dev:       "actorId": "JmouKsyUGqQHwa5Pp3t9L",
+343-@repo/permissions-api:dev:       "authSubject": "[shortened]",
+344-@repo/permissions-api:dev:       "traceId": "4e361fd9-3b31-4d2e-9fd7-67c0f8ed9f44",
+345-@repo/permissions-api:dev:       "requestId": "26332163-f7f0-4ef6-83ee-0003d912315e"
+346-@repo/permissions-api:dev:     }
+347:@repo/permissions-api:dev:     event: "rpc.permission_denied"
+348-@repo/permissions-api:dev:     method: "eth_getBalance"
+349-@repo/permissions-api:dev:     rpcReqId: 4
+350-@repo/permissions-api:dev:     denialMessage: "Forbidden"
+351-@repo/permissions-api:dev:     reason: "eth_getBalance address check failed. Address 0x0000000000000000000000000000000000000001 does not belong to current user/tenant/service"
+352-@repo/permissions-api:dev:     message: "RPC permission denied"
+353-@repo/permissions-api:dev: [04:06:10.872] INFO (2504):
+354-@repo/permissions-api:dev:     reqId: "req-8"
+355-@repo/permissions-api:dev:     role: "rpc"
