@@ -6,7 +6,10 @@ Digest:  sha256:7d09df61d7d00e32084af11906125cfc5735a0c8925d503064c54141006a6152
 Container: besu-qbft
 ID:      d7063b7e1a395287cc20541210665295e760d4338fac8ca39745e3cb32f9f527
 
-Start command:
+Full start command (run from the folder holding genesis.json and node1/):
+docker run -d --name besu-qbft -u "$(id -u):$(id -g)" -p 8545:8545 -v "$PWD/node1/data":/data -v "$PWD/genesis.json":/genesis.json hyperledger/besu:latest --data-path=/data --genesis-file=/genesis.json --rpc-http-enabled --rpc-http-host=0.0.0.0 --rpc-http-api=ETH,NET,QBFT,WEB3 --host-allowlist="*" --rpc-http-cors-origins="all" --min-gas-price=0 --profile=ENTERPRISE
+
+Command inside the container:
 besu-entry.sh --data-path=/data --genesis-file=/genesis.json --rpc-http-enabled --rpc-http-host=0.0.0.0 --rpc-http-api=ETH,NET,QBFT,WEB3 --host-allowlist=* --rpc-http-cors-origins=all --min-gas-price=0 --profile=ENTERPRISE
 
 This is an open test setup (no RPC authentication). Do not use it in production.

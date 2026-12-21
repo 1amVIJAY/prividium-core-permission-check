@@ -52,6 +52,7 @@ Second round, with Besu:
 - `besu_upstream_user_test.txt`: ordinary user calls through Core
 - `besu_upstream_admin_test.txt`: administrator calls through Core
 - `denial_events_excerpt.txt`: log lines showing why calls were denied
+- `nonce_stack_excerpt.txt`: first-round log lines showing the ordinary user's call failing at the nonce lookup
 
 ## Scripts
 
@@ -66,7 +67,7 @@ The files in `scripts/` were run from `packages/prividium-sdk` inside the Privid
 | 5 | `rpc-user-test.mts` | runs the calls as the ordinary user |
 | 6 | `rpc-auth-test.mts` | runs the calls as the administrator |
 
-Before running them, create the folder `~/prividium-secrets`. Add the address printed by step 1 to `CRYPTO_NATIVE_ADMIN_WALLETS`. The addresses written inside the scripts are from my run, so change them for yours.
+Before running them, create the folder `~/prividium-secrets`. Add the address printed by step 1 to `CRYPTO_NATIVE_ADMIN_WALLETS`, then restart the API. The addresses written inside the scripts are from my run, so change them for yours.
 
 No private keys are stored in this repository.
 
