@@ -1,0 +1,43 @@
+Besu setup used as the stand-in upstream node
+Recorded after the test from the same container (docker images, docker ps, docker cp).
+
+Image:   hyperledger/besu:latest
+Digest:  sha256:7d09df61d7d00e32084af11906125cfc5735a0c8925d503064c54141006a6152
+Container: besu-qbft
+ID:      d7063b7e1a395287cc20541210665295e760d4338fac8ca39745e3cb32f9f527
+
+Start command:
+besu-entry.sh --data-path=/data --genesis-file=/genesis.json --rpc-http-enabled --rpc-http-host=0.0.0.0 --rpc-http-api=ETH,NET,QBFT,WEB3 --host-allowlist=* --rpc-http-cors-origins=all --min-gas-price=0 --profile=ENTERPRISE
+
+This is an open test setup (no RPC authentication). Do not use it in production.
+
+genesis.json:
+{
+  "config" : {
+    "chainId" : 1337,
+    "londonBlock" : 0,
+    "shanghaiTime" : 0,
+    "zeroBaseFee" : true,
+    "qbft" : {
+      "blockperiodseconds" : 2,
+      "epochlength" : 30000,
+      "requesttimeoutseconds" : 4
+    }
+  },
+  "nonce" : "0x0",
+  "timestamp" : "0x58ee40ba",
+  "gasLimit" : "0x47b760",
+  "difficulty" : "0x1",
+  "mixHash" : "0x63746963616c2062797a616e74696e65206661756c7420746f6c6572616e6365",
+  "coinbase" : "0x0000000000000000000000000000000000000000",
+  "alloc" : {
+    "13a84AA3a6A6C3ED84D81bA97e657dF2f7133262" : {
+      "balance" : "0xad78ebc5ac6200000"
+    }
+  },
+  "extraData" : "0xf83aa00000000000000000000000000000000000000000000000000000000000000000d594805cff8f7f9d394b39f969d108d4e552b0e2e85ec080c0"
+}
+
+Notes:
+- extraData lists one validator: 0x805cff8f7f9d394b39f969d108d4e552b0e2e85e
+- The test read 0xad78ebc5ac61cf0c3 for 0x13a8...3262, slightly below the genesis balance above.
