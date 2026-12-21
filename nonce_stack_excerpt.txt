@@ -1,0 +1,41 @@
+@repo/permissions-api:dev:       "authSubject": "[shortened]",
+@repo/permissions-api:dev:       "traceId": "8e3753a9-0997-4df8-a6c5-e4289571daf5",
+@repo/permissions-api:dev:       "requestId": "cc8b899d-cab6-41eb-9a79-4f62bb680bab"
+@repo/permissions-api:dev:     }
+@repo/permissions-api:dev:     message: "Error in handler"
+@repo/permissions-api:dev:     id: 1
+@repo/permissions-api:dev:     params: [
+@repo/permissions-api:dev:       "0x7A39CF207c5079b1a3fd3886102ff9C274a91510",
+@repo/permissions-api:dev:       "latest"
+@repo/permissions-api:dev:     ]
+@repo/permissions-api:dev:     method: "eth_getBalance"
+@repo/permissions-api:dev:     cause: {
+@repo/permissions-api:dev:       "method": "eth_getTransactionCount",
+@repo/permissions-api:dev:       "params": [
+@repo/permissions-api:dev:         "0x7a39cf207c5079b1a3fd3886102ff9c274a91510",
+@repo/permissions-api:dev:         "latest"
+@repo/permissions-api:dev:       ],
+@repo/permissions-api:dev:       "rpcReqId": "1_getNonce_0x7a39cf207c5079b1a3fd3886102ff9c274a91510",
+@repo/permissions-api:dev:       "err": {}
+@repo/permissions-api:dev:     }
+@repo/permissions-api:dev:     err: {
+@repo/permissions-api:dev:       "type": "Error",
+@repo/permissions-api:dev:       "message": "error calling target rpc: \"eth_getTransactionCount\"",
+@repo/permissions-api:dev:       "stack":
+@repo/permissions-api:dev:           Error: error calling target rpc: "eth_getTransactionCount"
+@repo/permissions-api:dev:               at <anonymous> (/home/metalawyer/prividium-core/apps/permissions-api/src/chains/evm/rpc/target-rpc.ts:299:23)
+@repo/permissions-api:dev:               at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+@repo/permissions-api:dev:               at async <anonymous> (/home/metalawyer/prividium-core/apps/permissions-api/src/chains/evm/rpc/target-rpc.ts:291:30)
+@repo/permissions-api:dev:               at async TargetRpc.observeUpstream (/home/metalawyer/prividium-core/apps/permissions-api/src/rpc/node-rpc.ts:88:26)
+@repo/permissions-api:dev:               at async TargetRpc.send (/home/metalawyer/prividium-core/apps/permissions-api/src/chains/evm/rpc/target-rpc.ts:290:22)
+@repo/permissions-api:dev:               at async TargetRpc.nonceFor (/home/metalawyer/prividium-core/apps/permissions-api/src/chains/evm/rpc/target-rpc.ts:354:26)
+@repo/permissions-api:dev:               at async <anonymous> (/home/metalawyer/prividium-core/apps/permissions-api/src/chains/evm/rpc/methods/generic-handlers/check-address-or-contract-ownership.ts:56:31)
+@repo/permissions-api:dev:               at async Promise.all (index 0)
+@repo/permissions-api:dev:               at async waitForAll (/home/metalawyer/prividium-core/apps/permissions-api/src/rpc/wait-for-all.ts:6:16)
+@repo/permissions-api:dev:               at async Promise.all (index 3)
+@repo/permissions-api:dev:     }
+@repo/permissions-api:dev: [04:01:18.975] INFO (2138):
+@repo/permissions-api:dev:     reqId: "req-9"
+@repo/permissions-api:dev:     role: "rpc"
+@repo/permissions-api:dev:     actor: {
+@repo/permissions-api:dev:       "actorType": "user",
